@@ -8,4 +8,5 @@
     * [[Guild Data|Event-"Guild Data"]]
   * [[Operations|Enums-Operations]]
     * [[Move Item|Operation-"Move Item"]]
+    * [[Get Guild Description|Operation-"Get Guild Description"]]
   * [[Identifier|Identifier]]
