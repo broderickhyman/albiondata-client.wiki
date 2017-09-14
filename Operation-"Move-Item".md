@@ -4,7 +4,7 @@ Code: 21
 
 Associated Event: [[Item Moved|Event-"Item Moved"]]
 
-Description: This operation gets sent if the player is moving an item, i.e. between different containers or within a container. To find the actual item that has been moved, you need to handle the Item Moved event.
+Description: This operation gets sent if the player is moving an item, i.e. between different containers or within a container. To find the actual item that has been moved, you need to handle the *Item Moved* event, that corresponds to the target container ID and the target move counter.
 
 # Example Output
 ```
@@ -13,7 +13,7 @@ map[0:7 1:[122 51 -67 -80 -91 -92 -73 68 -66 -65 -18 99 24 46 -65 117] 2:29 3:6 
 
 * 0=source position
 * 1=source container ID
-* 2=counter?
+* 2=source move counter. it gets incremented either by 1 or 2
 * 3=target position
 * 4=target container ID
-* 5=counter?
+* 5=target move counter. it gets incremented either by 1 or 2
