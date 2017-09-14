@@ -4,6 +4,7 @@
 * [[Developer Documentation|Developer-Documentation]]
   * [[Events|Enums-Events]]
     * [[Item Moved|Event-"Item Moved"]]
+    * [[Player Position|Event-"Player Position"]]
   * [[Operations|Enums-Operations]]
     * [[Move Item|Operation-"Move Item"]]
   * [[Identifier|Identifier]]
