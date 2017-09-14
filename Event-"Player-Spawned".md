@@ -26,8 +26,8 @@ map[0:214474 11:[-47.79929 12.031229] 26:845 12:[-47.79929 12.031229] 30:6364066
 | 7   | GuildName ||
 | 8   | GuildID  | UUID |
 | 10  | GamePack ||
-| 11   | Coordinates | |
-| 12   | Coordinates? | Same as 11? |
+| 11   | SpawnCoordinates | |
+| 12   | SpawnCoordinates? | Same as 11? |
 | 13   |||
 | 15   |||
 | 21   |||
