@@ -1,5 +1,6 @@
 | Event Name                    | ID  |
 |-------------------------------|-----|
+| inventory changed             |  20 |
 | character information         |  22 |
 | equipment item                |  23 |
 | stackable item                |  24 |
