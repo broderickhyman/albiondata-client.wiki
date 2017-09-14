@@ -5,7 +5,7 @@
 | stackable item        |  24 |
 | furniture item        |  25 |
 | journal item          |  26 |
-| container opening     |  42 |
+| bank box opening      |  42 |
 | chat message          |  60 |
 | equipment list        |  71 |
 | player online status  |  77 |
