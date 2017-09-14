@@ -153,7 +153,7 @@
 | ClaimAttachmentFromMail                 | 150 | (0x96 ) |
 | UpdateLfgInfo                           | 151 | (0x97 ) |
 | GetLfgInfos                             | 152 | (0x98 ) |
-| GetMyGuildLfgInfo                       | 153 | (0x99 ) |
+| GetGuildDescription                     | 153 | (0x99 ) |
 | GetLfgDescriptionText                   | 154 | (0x9A ) |
 | LfgApplyToGuild                         | 155 | (0x9B ) |
 | AnswerLfgGuildApplication               | 156 | (0x9C ) |
