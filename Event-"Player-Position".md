@@ -1,6 +1,6 @@
 Event Type: 16
 
-Description: This event gets sent regularly to inform the player about its real position. For some reason this message is usually sent twice.
+Description: This event gets sent regularly to inform the game client about its real position of itself and other players. For some reason this message is usually sent twice, but with different sub-types.
 
 ## Example Output
 
@@ -9,8 +9,8 @@ map[5:636409987609077098 6:0 252:16 0:325 1:325 2:[177.75 59.742527] 3:160 4:636
 map[2:[177.75 59.742527] 3:310 4:636409987609077098 5:636409987609077098 6:0 252:16 0:325 1:325]
 ```
 
-* 0=SpawnID
-* 1=SpawnID
+* 0=SpawnID of the player
+* 1=SpawnID of the player
 * 2=coordinates (X, Y)
 * 3=seems to be either 310, 160 or 235
 * 4=probably a timestamp
