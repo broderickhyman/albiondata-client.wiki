@@ -12,5 +12,6 @@
 | equipment list                |  71 |
 | generic container contents    |  75 |
 | player online status          |  77 |
+| [[guild data|Event-"Guild Data"]]             | 109 |
 | skill data                    | 114 |
 | loot event                    | 214 |
