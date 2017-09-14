@@ -27,8 +27,8 @@
 | ConsoleCommand                          | 24  | (0x18 ) |
 | ChatMessage                             | 25  | (0x19 ) |
 | ReportClientError                       | 26  | (0x1A ) |
-| RegisterToObject                        | 27  | (0x1B ) |
-| UnRegisterFromObject                    | 28  | (0x1C ) |
+| RegisterToObject                        | 27  | (0x1B ) | (seems to be Bank Open, maybe opening the bank is more generic)
+| UnRegisterFromObject                    | 28  | (0x1C ) | (seems to be Bank Close, maybe opening the bank is more generic)
 | CraftBuildingChangeSettings             | 29  | (0x1D ) |
 | CraftBuildingTakeMoney                  | 30  | (0x1E ) |
 | RepairBuildingChangeSettings            | 31  | (0x1F ) |
