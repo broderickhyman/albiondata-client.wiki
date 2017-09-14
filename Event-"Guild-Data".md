@@ -7,6 +7,7 @@ Description: Seems to contain general data about a guild
 ```
 map[2: 3:4 10:0 14:0 16:0 0:128053 12:3427780000 21:12 7:36025143633 11:7451008153 20:34 13:22495718980 17:0 252:109 18:0 22:13 15:0 25:0 1:Hampelus 6:14199067770 8:0 4:Oxisto 9:0 24:1.3 5:0 19:9 23:16777215]"
 ```
-1=Name
-4=Founder Name / Could also be current leader?
-6=SilverTreasury
+* 1=Name
+* 4=Founder Name / Could also be current leader?
+* 6=SilverTreasury
+
