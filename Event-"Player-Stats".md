@@ -8,7 +8,7 @@ map[5:test 8:4141.6753 17:0 19:0 23:18 1:Oxisto 3:8 7:17780730314 10:0 12:362518
 * 0=?
 * 1=Name
 * 2=Guild
-* 3=?
+* 3=Possibly guild rank
 * 4=Alliance
 * 5=Personal message
 * 6=Silver
@@ -23,9 +23,9 @@ map[5:test 8:4141.6753 17:0 19:0 23:18 1:Oxisto 3:8 7:17780730314 10:0 12:362518
 * 15=Resources invested in buildings
 * 16=Fame for crafting
 * 17=Participated GvG fights
-* 18=?
-* 19=?
-* 20=?
+* 18=Killed players in GvG fights
+* 19=GvG Experience
+* 20=GvG Experience as ally
 * 21=Guild silver account balance
 * 22=?
 * 23=?
