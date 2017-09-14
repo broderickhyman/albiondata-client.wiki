@@ -11,4 +11,8 @@ map[2: 3:4 10:0 14:0 16:0 0:128053 12:3427780000 21:12 7:36025143633 11:74510081
 * 3=Number of members
 * 4=Founder Name / Could also be current leader?
 * 6=SilverTreasury
-
+* 7=Total guild fame
+* 10=Fame for killing players
+* 11=Fame for killing mobs
+* 12=Fame for gathering
+* 13=Fame for crafting
