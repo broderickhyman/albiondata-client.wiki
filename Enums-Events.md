@@ -1,7 +1,7 @@
 | Event Name                    | ID  |
 |-------------------------------|-----|
-| [player position](Event-"Player Position")   |  16 |
-| [item moved](Event-"Item-Moved")             |  20 |
+| [[player position|Event-"Player Position"]]   |  16 |
+| [[item moved|Event-"Item-Moved"]]             |  20 |
 | character information         |  22 |
 | equipment item                |  23 |
 | stackable item                |  24 |
