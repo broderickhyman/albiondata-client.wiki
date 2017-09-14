@@ -1,6 +1,6 @@
 Event Type: 109
 
-Description: Seems to contain general data about a guild
+Description: Seems to contain general stats about a guild
 
 ## Example Output
 
@@ -9,8 +9,9 @@ map[2: 3:4 10:0 14:0 16:0 0:128053 12:3427780000 21:12 7:36025143633 11:74510081
 ```
 * 0=?
 * 1=Name
+* 2=Alliance name
 * 3=Number of members
-* 4=Founder Name / Could also be current leader?
+* 4=Leader
 * 5=Number of territories
 * 6=SilverTreasury
 * 7=Total guild fame
