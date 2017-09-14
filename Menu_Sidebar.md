@@ -7,6 +7,7 @@
     * [[Item Moved|Event-"Item Moved"]]
     * [[Player Position|Event-"Player Position"]]
     * [[Player Stats|Event-"Player Stats"]]
+    * [[Player Spawned|Event-"Player Spawned"]]
   * [[Operations|Enums-Operations]]
     * [[Move Item|Operation-"Move Item"]]
     * [[Get Guild Description|Operation-"Get Guild Description"]]
