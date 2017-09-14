@@ -3,6 +3,7 @@
 * Packet Info
   * Events
     * [[Enums Events|Enums-Events]]
-    * [Container Changed](Event-"Container-Changed")
+    * [Container Changed|Event-"Container-Changed"]]
   * Operations
     * [[Enums Operations|Enums-Operations]]
+    * [[MoveItem|Operation-"Move Item"]]
