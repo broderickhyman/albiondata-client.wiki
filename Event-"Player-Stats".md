@@ -8,7 +8,7 @@ map[5:test 8:4141.6753 17:0 19:0 23:18 1:Oxisto 3:8 7:17780730314 10:0 12:362518
 * 0=?
 * 1=Name
 * 2=Guild
-* 3=Possibly guild rank
+* 3=Guild rank (8=leader)
 * 4=Alliance
 * 5=Personal message
 * 6=Silver
