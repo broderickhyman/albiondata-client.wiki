@@ -1,6 +1,6 @@
 | Event Name                    | ID  |
 |-------------------------------|-----|
-| [inventory changed](https://gist.github.com/oxisto/b846126d7f0a4b5a3d1d842b29738e28)             |  20 |
+| [inventory changed](Event-"Container-Changed")             |  20 |
 | character information         |  22 |
 | equipment item                |  23 |
 | stackable item                |  24 |
