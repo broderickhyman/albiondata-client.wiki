@@ -1,5 +1,3 @@
-# Event "Container Changed"
-
 Basically everything which holds items (bank, chests, inventory, equipped items) are regarded as "containers". Each container has a unique UUID. This event is trigged, when contents of the container have been changed by the player, i.e. by moving them.
 
 ## Example Output
