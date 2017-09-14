@@ -2,7 +2,7 @@
 |-------------------------------|-----|
 | [[player position|Event-"Player Position"]]   |  16 |
 | [[item moved|Event-"Item-Moved"]]             |  20 |
-| character information         |  22 |
+| [[player spawned|Event-"Player Spawned"]]         |  22 |
 | equipment item                |  23 |
 | stackable item                |  24 |
 | furniture item                |  25 |
