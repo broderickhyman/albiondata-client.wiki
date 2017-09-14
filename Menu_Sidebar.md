@@ -5,6 +5,7 @@
   * [[Events|Enums-Events]]
     * [[Item Moved|Event-"Item Moved"]]
     * [[Player Position|Event-"Player Position"]]
+    * [[Guild Data|Event-"Guild Data"]]
   * [[Operations|Enums-Operations]]
     * [[Move Item|Operation-"Move Item"]]
   * [[Identifier|Identifier]]
