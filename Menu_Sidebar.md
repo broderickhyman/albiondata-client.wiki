@@ -1,7 +1,8 @@
 * [[Home|Home]]
 * [[Building in Windows|Building-in-Windows]]
-* Paket Info
+* Packet Info
   * Events
     * [[Enums Events|Enums-Events]]
+    * [Container Changed](Event-"Container-Changed")
   * Operations
     * [[Enums Operations|Enums-Operations]]
