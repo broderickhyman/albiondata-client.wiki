@@ -22,7 +22,7 @@ map[5:test 8:4141.6753 17:0 19:0 23:18 1:Oxisto 3:8 7:17780730314 10:0 12:362518
 * 14=?
 * 15=Resources invested in buildings
 * 16=Fame for crafting
-* 17=?
+* 17=Participated GvG fights
 * 18=?
 * 19=?
 * 20=?
