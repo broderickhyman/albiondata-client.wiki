@@ -2,7 +2,7 @@ Type: Operation Request
 
 Code: 21
 
-Associated Event: [Item Moved(Event-"Container-Changed")]
+Associated Event: [[Item Moved|Event-"Item Moved"]]
 
 # Example Output
 ```
