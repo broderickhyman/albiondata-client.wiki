@@ -20,11 +20,19 @@ map[0:214474 11:[-47.79929 12.031229] 26:845 12:[-47.79929 12.031229] 30:6364066
 | Idx | Name      | Comments       |
 |-----|-----------|----------------|
 | 0   | SpawnID ||
-| 11   |||
-| 12   |||
+| 1   | PlayerName ||
+| 5   | AppearenceJSON ||
+| 6   | CharacterID | UUID |
+| 7   | GuildName ||
+| 8   | GuildID  | UUID |
+| 10  | GamePack ||
+| 11   | Coordinates | |
+| 12   | Coordinates? | Same as 11? |
 | 13   |||
 | 15   |||
 | 21   |||
+| 41   | AllianceName ||
+| 42   | AllianceID ||
 | 43   |||
 | 45   |||
 | 0   |||
