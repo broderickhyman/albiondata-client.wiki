@@ -10,7 +10,10 @@ map[0:335 1:8 2:[122 51 -67 -80 -91 -92 -73 68 -66 -65 -18 99 24 46 -65 117] 3:1
 ```
 
 ## Fields
-* 0=ID of object in container. This may be related to some unity object ID, since the ID stays the same if you move an item between different containers
-* 1=Position which changed, beginning at 0
-* 2=ID of container
-* 3=Move counter. It corresponds to the move counter in the *Move Item* operation.
+
+| Idx | Name           | Comments       |
+|-----|----------------|----------------|
+| 0   | SpawnID        ||
+| 1   | NewPosition    ||
+| 2   | NewContainerID ||
+| 3   | MoveCounter    | It corresponds to the `TargetMoveCounter` in the [[Move Item|Operation-"Move-Item"]] operation. |
