@@ -12,6 +12,6 @@ map[4:636409981909065799 5:636409981909065799 6:0 252:16 0:255 1:255 2:[220.4143
 * 0=?
 * 1=?
 * 2=coordinates (X, Y)
-* 3=?
+* 3=seems to be either 310, 160 or 235
 * 4=probably a timestamp
 * 5=probably a timestamp
