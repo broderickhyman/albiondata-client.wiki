@@ -33,7 +33,7 @@ map[0:214474 11:[-47.79929 12.031229] 26:845 12:[-47.79929 12.031229] 30:6364066
 | 10  | StarterStatus | (veteran-starter, epic-starter) |
 | 11   | SpawnCoordinates | |
 | 12   | SpawnCoordinates? | Same as 11? |
-| 13   | ? | int, another timestamp|
+| 13   | Timestamp | Seems to be the packet or spawn timestamp |
 | 14   | ? | float |
 | 15   | ? | float |
 | 16   | ?| int |
