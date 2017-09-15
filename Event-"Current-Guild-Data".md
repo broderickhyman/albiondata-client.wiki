@@ -1,6 +1,6 @@
 Event Type: 76
 
-Description: Seems to contain a lot of information about guilds, such as its members
+Description: Seems to contain a lot of information about the guild of the player, such as its members
 
 ## Example Output
 
@@ -38,7 +38,7 @@ map[
 
 | Idx | Name           | Comments       |
 |-----|----------------|----------------|
-| 0   | ?        | UUID |
+| 0   | GuildID        | UUID |
 | 1   | MemberIDs  | Array of CharacterIDs |
 | 2   | Members  | Array of character names |
 | 4   | MemberRanks | Describes which players have which ranks (8=leader) |
