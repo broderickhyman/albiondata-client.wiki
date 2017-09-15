@@ -3,6 +3,7 @@
   * [[Building in Windows|Building-in-Windows]]
 * [[Developer Documentation|Developer-Documentation]]
   * [[Events|Enums-Events]]
+    * [[Current Guild Data|Event-"Current Guild Data"]]
     * [[Guild Stats|Event-"Guild Stats"]]
     * [[Item Moved|Event-"Item Moved"]]
     * [[Player Position|Event-"Player Position"]]
