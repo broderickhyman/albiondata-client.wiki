@@ -1,6 +1,6 @@
 Event Type: 22
 
-Description: This gets sent when a new player "spawns" (including the current player itself)
+Description: This gets sent when a new player "spawns" (excluding the current player itself)
 
 ## Example Output
 
