@@ -52,7 +52,7 @@ map[0:214474 11:[-47.79929 12.031229] 26:845 12:[-47.79929 12.031229] 30:6364066
 | 29   | ? | float, maybe reputation? |
 | 30   | ? | Probably a timestamp |
 | 31   | ? | int |
-| 32   | ? | []int |
+| 32   | Gear | []int {<Main hand> <Off Hand> <Head> <Chest> <Boots> <Bag> <Cape> <Mount> <Potion> <Food>}|
 | 33   | ? | []int |
 | 34   | ? | int |
 | 35   | ? | int |
@@ -63,6 +63,6 @@ map[0:214474 11:[-47.79929 12.031229] 26:845 12:[-47.79929 12.031229] 30:6364066
 | 40   | ? | int |
 | 41   | AllianceName ||
 | 42   | AllianceID ||
-| 43   | ? | boolean, maybe is friend/guild/alliance? |
+| 43   | Attackable? | true if player is Hostile, although if they got shield from zone change its flagged as false |
 | 44   | ? | boolean, maybe is friend/guild/alliance? |
 | 45   | ? | boolean, maybe is friend/guild/alliance? |
