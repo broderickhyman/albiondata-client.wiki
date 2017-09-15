@@ -11,7 +11,7 @@
 | chat message                  |  60 |
 | equipment list                |  71 |
 | generic container contents    |  75 |
-| [[guild data|Event-"Guild Data"]] | 76 |
+| [[current guild data|Event-"Current Guild Data"]] | 76 |
 | player online status          |  77 |
 | [[player stats|Event-"Player Stats"]]             | 106|
 | [[guild stats|Event-"Guild Stats"]]             | 109 |
