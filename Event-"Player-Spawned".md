@@ -21,28 +21,47 @@ map[0:214474 11:[-47.79929 12.031229] 26:845 12:[-47.79929 12.031229] 30:6364066
 |-----|-----------|----------------|
 | 0   | SpawnID ||
 | 1   | PlayerName ||
+| 2   | ? | int |
+| 3   | ? | int |
+| 4   | ? | int |
 | 5   | AppearenceJSON ||
 | 6   | CharacterID | UUID |
 | 7   | GuildName ||
 | 8   | GuildID  | UUID |
+| 9   | ? | string |
 | 10  | GamePack ||
 | 11   | SpawnCoordinates | |
 | 12   | SpawnCoordinates? | Same as 11? |
-| 13   |||
-| 15   |||
-| 21   |||
+| 13   | ? | int, another timestamp|
+| 14   | ? | float |
+| 15   | ? | float |
+| 16   | ?| int |
+| 17   | ?| int |
+| 18   | ?| int |
+| 19   | ?| float |
+| 20   | ? | Probably a timestamp |
+| 21   | ? | int, could be a spawn ID |
+| 22   | ? | int|
+| 23   | ? | float |
+| 24   | ? | int, looks like timestamp |
+| 25   | ? | int, seems to be the same as 26 |
+| 26   | ? | int |
+| 27   | ? | float |
+| 28   | ? | int, looks like timestamp |
+| 29   | ? | float, maybe reputation? |
+| 30   | ? | Probably a timestamp |
+| 31   | ? | int |
+| 32   | ? | []int |
+| 33   | ? | []int |
+| 34   | ? | int |
+| 35   | ? | int |
+| 36   | ? | int |
+| 37   | ? | int |
+| 38   | ? | int, almost looks like a timestamp but too short |
+| 39   | ? | float, < 1 |
+| 40   | ? | int |
 | 41   | AllianceName ||
 | 42   | AllianceID ||
-| 43   |||
-| 45   |||
-| 0   |||
-| 0   |||
-| 0   |||
-| 0   |||
-| 0   |||
-| 0   |||
-| 0   |||
-| 0   |||
-| 0   |||
-| 0   |||
-| 0   |||
+| 43   | ? | boolean, maybe is friend/guild/alliance? |
+| 44   | ? | boolean, maybe is friend/guild/alliance? |
+| 45   | ? | boolean, maybe is friend/guild/alliance? |
