@@ -29,7 +29,8 @@ map[0:214474 11:[-47.79929 12.031229] 26:845 12:[-47.79929 12.031229] 30:6364066
 | 7   | GuildName ||
 | 8   | GuildID  | UUID |
 | 9   | ? | string |
-| 10  | GamePack ||
+| 9  | FounderStatus | (legendary-founder, veteran-founder, epic-founder) |
+| 10  | StarterStatus | (veteran-starter, epic-starter) |
 | 11   | SpawnCoordinates | |
 | 12   | SpawnCoordinates? | Same as 11? |
 | 13   | ? | int, another timestamp|
