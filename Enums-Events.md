@@ -1,6 +1,6 @@
 | Event Name                    | ID  |
 |-------------------------------|-----|
-| object exit                 |  1 |
+| item exit                 |  1 |
 | [[player position|Event-"Player Position"]]   |  16 |
 | [[item moved|Event-"Item-Moved"]]             |  20 |
 | [[player spawned|Event-"Player Spawned"]]         |  22 |
