@@ -63,6 +63,6 @@ map[0:214474 11:[-47.79929 12.031229] 26:845 12:[-47.79929 12.031229] 30:6364066
 | 40   | ? | int |
 | 41   | AllianceName ||
 | 42   | AllianceID ||
-| 43   | Attackable? | true if player is Hostile, although if they got shield from zone change its flagged as false |
+| 43   | PVPFlag | Flagged for PVP = true |
 | 44   | ? | boolean, maybe is friend/guild/alliance? |
 | 45   | ? | boolean, maybe is friend/guild/alliance? |
