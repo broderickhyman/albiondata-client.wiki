@@ -8,6 +8,7 @@
 | stackable item                |  24 |
 | furniture item                |  25 |
 | journal item                  |  26 |
+| Self player                   |  28 |
 | bank container contents       |  42 |
 | chat message                  |  60 |
 | equipment list                |  71 |
