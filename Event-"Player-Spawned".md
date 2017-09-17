@@ -37,12 +37,12 @@ map[0:214474 11:[-47.79929 12.031229] 26:845 12:[-47.79929 12.031229] 30:6364066
 | 14   | ? | float |
 | 15   | ? | float |
 | 16   | ?| int |
-| 17   | ?| int |
-| 18   | ?| int |
+| 17   | Current Health| int |
+| 18   | Total Health| int |
 | 19   | ?| float |
 | 20   | ? | Probably a timestamp |
-| 21   | ? | int, could be a spawn ID |
-| 22   | ? | int|
+| 21   | current Mana | int|
+| 22   | Total Mana | int|
 | 23   | ? | float |
 | 24   | ? | Timestamp |
 | 25   | ? | int, seems to be the same as 26 |
