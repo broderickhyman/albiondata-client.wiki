@@ -70,13 +70,13 @@ Navigate to `~/go/`
 
 Create the directory and subdirectories and navigate there:
 ```
-mkdir -p src/github.com/regner
-cd src/github.com/regner
+mkdir -p src/github.com/broderickhyman
+cd src/github.com/broderickhyman
 ```
 
 Clone the repo
 
-`git clone https://github.com/regner/albiondata-client.git`
+`git clone https://github.com/broderickhyman/albiondata-client.git`
 
 ### Fetch supporting Libraries
 
