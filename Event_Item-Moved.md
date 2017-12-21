@@ -16,4 +16,4 @@ map[0:335 1:8 2:[122 51 -67 -80 -91 -92 -73 68 -66 -65 -18 99 24 46 -65 117] 3:1
 | 0   | SpawnID        ||
 | 1   | NewPosition    | The position within the container |
 | 2   | NewContainerID | The ID of the new container |
-| 3   | MoveCounter    | It corresponds to the `TargetMoveCounter` in the [[Move Item|Operation-"Move-Item"]] operation. |
+| 3   | MoveCounter    | It corresponds to the `TargetMoveCounter` in the [[Move Item|Operation_Move-Item]] operation. |
