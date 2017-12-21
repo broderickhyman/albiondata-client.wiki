@@ -3,13 +3,13 @@
   * [[Building in Windows|Building-in-Windows]]
 * [[Developer Documentation|Developer-Documentation]]
   * [[Events|Enums-Events]]
-    * [[Current Guild Data|Event_Current Guild Data
-    * [[Guild Stats|Event_Guild Stats
-    * [[Item Moved|Event_Item Moved
-    * [[Player Position|Event_Player Position
-    * [[Player Stats|Event_Player Stats
-    * [[Player Spawned|Event_Player Spawned
+    * [[Current Guild Data|Event-"Current Guild Data"]]
+    * [[Guild Stats|Event-"Guild Stats"]]
+    * [[Item Moved|Event-"Item Moved"]]
+    * [[Player Position|Event-"Player Position"]]
+    * [[Player Stats|Event-"Player Stats"]]
+    * [[Player Spawned|Event-"Player Spawned"]]
   * [[Operations|Enums-Operations]]
-    * [[Move Item|Operation_Move Item
-    * [[Get Guild Description|Operation_Get Guild Description
+    * [[Move Item|Operation-"Move Item"]]
+    * [[Get Guild Description|Operation-"Get Guild Description"]]
   * [[Identifier|Identifier]]

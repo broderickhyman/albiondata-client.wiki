@@ -2,7 +2,7 @@ Type: Operation Request
 
 Code: 21
 
-Associated Event: [[Item Moved|Event_Item Moved
+Associated Event: [[Item Moved|Event-"Item Moved"]]
 
 Description: This operation gets sent if the player is moving an item, i.e. between different containers or within a container. To find the actual item that has been moved, you need to handle the *Item Moved* event, that corresponds to the target container ID and the target move counter.
 

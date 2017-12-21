@@ -25,7 +25,7 @@
 | ChannelingCancel                        |22 | (0x16 ) | 
 | AttackBuildingStart                     |23 | (0x17 ) | 
 | InventoryDestroyItem                    |24 | (0x18 ) | 
-| [InventoryMoveItem](../Operation_Move-Item") |25 | (0x19 ) | 
+| [InventoryMoveItem](../Operation-"Move-Item") |25 | (0x19 ) | 
 | InventorySplitStack                     |26 | (0x1A ) | 
 | ChangeCluster                           |27 | (0x1B ) | 
 | ConsoleCommand                          |28 | (0x1C ) | 
