@@ -2,7 +2,7 @@ There are several identifiers and types of identifiers in the game. This page tr
 
 ## PersistentID
 
-For now, we call this PersistentID, this refers to anything in the game world, that is persistent, i.e. characters, guilds, containers. The preferred form of this id is the UUID-style string format. However, there is also a pseudo-base64 format of this. See the discussion here: https://github.com/Regner/albiondata-client/pull/126#issuecomment-327316813
+For now, we call this PersistentID, this refers to anything in the game world, that is persistent, i.e. characters, guilds, containers. The preferred form of this id is the UUID-style string format. However, there is also a pseudo-base64 format of this.
 
 ## SpawnID
 
