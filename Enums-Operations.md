@@ -1,290 +1,312 @@
-|ID| Operation Name                         |
-|--|----------------------------------------| 
-| 0| Unused                                 | 
-| 1| Ping                                   | 
-| 2| Join                                   | 
-| 3| CreateAccount                          | 
-| 4| Login                                  | 
-| 5| SendCrashLog                           | 
-| 6| CreateCharacter                        | 
-| 7| DeleteCharacter                        | 
-| 8| SelectCharacter                        | 
-| 9| RedeemKeycode                          | 
-| 10| GetGameServerByCluster                 | 
-| 11| GetSubscriptionDetails                 | 
-| 12| GetActiveSubscription                  | 
-| 13| GetSubscriptionUrl                     | 
-| 14| GetBuyTrialDetails                     | 
-| 15| GetReferralSeasonDetails               | 
-| 16| GetAvailableTrialKeys                  | 
-| 17| Move                                   | 
-| 18| AttackStart                            | 
-| 19| CastStart                              | 
-| 20| CastCancel                             | 
-| 21| TerminateToggleSpell                   | 
-| 22| ChannelingCancel                       | 
-| 23| AttackBuildingStart                    | 
-| 24| InventoryDestroyItem                   | 
-| 25| InventoryMoveItem                      | 
-| 26| InventorySplitStack                    | 
-| 27| ChangeCluster                          | 
-| 28| ConsoleCommand                         | 
-| 29| ChatMessage                            | 
-| 30| ReportClientError                      | 
-| 31| RegisterToObject                       | 
-| 32| UnRegisterFromObject                   | 
-| 33| CraftBuildingChangeSettings            | 
-| 34| CraftBuildingTakeMoney                 | 
-| 35| RepairBuildingChangeSettings           | 
-| 36| RepairBuildingTakeMoney                | 
-| 37| ActionBuildingChangeSettings           | 
-| 38| HarvestStart                           | 
-| 39| HarvestCancel                          | 
-| 40| TakeSilver                             | 
-| 41| ActionOnBuildingStart                  | 
-| 42| ActionOnBuildingCancel                 | 
-| 43| ItemRerollQualityStart                 | 
-| 44| ItemRerollQualityCancel                | 
-| 45| InstallResourceStart                   | 
-| 46| InstallResourceCancel                  | 
-| 47| InstallSilver                          | 
-| 48| BuildingFillNutrition                  | 
-| 49| BuildingChangeRenovationState          | 
-| 50| BuildingBuySkin                        | 
-| 51| BuildingClaim                          | 
-| 52| BuildingGiveup                         | 
-| 53| BuildingNutritionSilverStorageDeposit  | 
-| 54| BuildingNutritionSilverStorageWithdraw | 
-| 55| BuildingNutritionSilverRewardSet       | 
-| 56| ConstructionSiteCreate                 | 
-| 57| PlaceableItemPlace                     | 
-| 58| PlaceableItemPlaceCancel               | 
-| 59| PlaceableObjectPickup                  | 
-| 60| FurnitureObjectUse                     | 
-| 61| FarmableHarvest                        | 
-| 62| FarmableFinishGrownItem                | 
-| 63| FarmableDestroy                        | 
-| 64| FarmableGetProduct                     | 
-| 65| FarmableFill                           | 
-| 66| LaborerObjectPlace                     | 
-| 67| LaborerObjectPlaceCancel               | 
-| 68| CastleGateUse                          | 
-| 69| AuctionCreateOffer                     | 
-| 70| AuctionCreateRequest                   | 
-| 71| AuctionGetOffers                       | 
-| 72| AuctionGetRequests                     | 
-| 73| AuctionBuyOffer                        | 
-| 74| AuctionAbortAuction                    | 
-| 75| AuctionAbortOffer                      | 
-| 76| AuctionAbortRequest                    | 
-| 77| AuctionSellRequest                     | 
-| 78| AuctionGetFinishedAuctions             | 
-| 79| AuctionFetchAuction                    | 
-| 80| AuctionGetMyOpenOffers                 | 
-| 81| AuctionGetMyOpenRequests               | 
-| 82| AuctionGetMyOpenAuctions               | 
-| 83| AuctionGetItemsAverage                 | 
-| 84| ContainerOpen                          | 
-| 85| ContainerClose                         | 
-| 86| Respawn                                | 
-| 87| Suicide                                | 
-| 88| JoinGuild                              | 
-| 89| LeaveGuild                             | 
-| 90| CreateGuild                            | 
-| 91| InviteToGuild                          | 
-| 92| DeclineGuildInvitation                 | 
-| 93| KickFromGuild                          | 
-| 94| DuellingChallengePlayer                | 
-| 95| DuellingAcceptChallenge                | 
-| 96| DuellingDenyChallenge                  | 
-| 97| ChangeClusterTax                       | 
-| 98| ClaimTerritory                         | 
-| 99| GiveUpTerritory                        | 
-| 100| ChangeTerritoryAccessRights            | 
-| 101| GetMonolithInfo                        | 
-| 102| GetClaimInfo                           | 
-| 103| GetAttackInfo                          | 
-| 104| GetTerritorySeasonPoints               | 
-| 105| GetAttackSchedule                      | 
-| 106| ScheduleAttack                         | 
-| 107| GetMatches                             | 
-| 108| GetMatchDetails                        | 
-| 109| JoinMatch                              | 
-| 110| LeaveMatch                             | 
-| 111| ChangeChatSettings                     | 
-| 112| LogoutStart                            | 
-| 113| LogoutCancel                           | 
-| 114| ClaimOrbStart                          | 
-| 115| ClaimOrbCancel                         | 
-| 116| OpenBattleVault                        | 
-| 117| CloseBattleVault                       | 
-| 118| DepositToGuildAccount                  | 
-| 119| WithdrawalFromAccount                  | 
-| 120| ChangeGuildPayUpkeepFlag               | 
-| 121| ChangeGuildTax                         | 
-| 122| GetMyTerritories                       | 
-| 123| MorganaCommand                         | 
-| 124| GetServerInfo                          | 
-| 125| InviteMercenaryToMatch                 | 
-| 126| SubscribeToCluster                     | 
-| 127| AnswerMercenaryInvitation              | 
-| 128| GetCharacterEquipment                  | 
-| 129| GetCharacterStats                      | 
-| 130| GetKillHistoryDetails                  | 
-| 131| LearnMasteryLevel                      | 
-| 132| ChangeAvatar                           | 
-| 133| PromotePlayer                          | 
-| 134| DemotePlayer                           | 
-| 135| GetRankings                            | 
-| 136| GetRank                                | 
-| 137| GetGvgSeasonRankings                   | 
-| 138| GetGvgSeasonRank                       | 
-| 139| GetGvgSeasonHistoryRankings            | 
-| 140| KickFromGvGMatch                       | 
-| 141| InviteToPlayerTrade                    | 
-| 142| PlayerTradeCancel                      | 
-| 143| PlayerTradeInvitationAccept            | 
-| 144| PlayerTradeAddItem                     | 
-| 145| PlayerTradeRemoveItem                  | 
-| 146| PlayerTradeAcceptTrade                 | 
-| 147| PlayerTradeSetSilverOrGold             | 
-| 148| SendMiniMapPing                        | 
-| 149| Stuck                                  | 
-| 150| BuyRealEstate                          | 
-| 151| ClaimRealEstate                        | 
-| 152| GiveUpRealEstate                       | 
-| 153| ChangeRealEstateOutline                | 
-| 154| GetMailInfos                           | 
-| 155| ReadMail                               | 
-| 156| SendNewMail                            | 
-| 157| DeleteMail                             | 
-| 158| ClaimAttachmentFromMail                | 
-| 159| UpdateLfgInfo                          | 
-| 160| GetLfgInfos                            | 
-| 161| GetMyGuildLfgInfo                      | 
-| 162| GetLfgDescriptionText                  | 
-| 163| LfgApplyToGuild                        | 
-| 164| AnswerLfgGuildApplication              | 
-| 165| GetClusterInfo                         | 
-| 166| RegisterChatPeer                       | 
-| 167| SendChatMessage                        | 
-| 168| JoinChatChannel                        | 
-| 169| LeaveChatChannel                       | 
-| 170| SendWhisperMessage                     | 
-| 171| Say                                    | 
-| 172| PlayEmote                              | 
-| 173| StopEmote                              | 
-| 174| GetClusterMapInfo                      | 
-| 175| AccessRightsChangeSettings             | 
-| 176| Mount                                  | 
-| 177| MountCancel                            | 
-| 178| BuyJourney                             | 
-| 179| SetSaleStatusForEstate                 | 
-| 180| ResolveGuildOrPlayerName               | 
-| 181| GetRespawnInfos                        | 
-| 182| MakeHome                               | 
-| 183| LeaveHome                              | 
-| 184| ResurrectionReply                      | 
-| 185| AllianceCreate                         | 
-| 186| AllianceDisband                        | 
-| 187| AllianceGetMemberInfos                 | 
-| 188| AllianceInvite                         | 
-| 189| AllianceAnswerInvitation               | 
-| 190| AllianceCancelInvitation               | 
-| 191| AllianceKickGuild                      | 
-| 192| AllianceLeave                          | 
-| 193| AllianceChangeGoldPaymentFlag          | 
-| 194| AllianceGetDetailInfo                  | 
-| 195| GetIslandInfos                         | 
-| 196| AbandonMyIsland                        | 
-| 197| BuyMyIsland                            | 
-| 198| BuyGuildIsland                         | 
-| 199| AbandonGuildIsland                     | 
-| 200| UpgradeMyIsland                        | 
-| 201| UpgradeGuildIsland                     | 
-| 202| MonolithBankOpen                       | 
-| 203| MonolithBankClose                      | 
-| 204| TerritoryFillNutrition                 | 
-| 205| TeleportBack                           | 
-| 206| PartyInvitePlayer                      | 
-| 207| PartyAnswerInvitation                  | 
-| 208| PartyLeave                             | 
-| 209| PartyKickPlayer                        | 
-| 210| PartyMakeLeader                        | 
-| 211| PartyChangeLootSetting                 | 
-| 212| GetGuildMOTD                           | 
-| 213| SetGuildMOTD                           | 
-| 214| ExitEnterStart                         | 
-| 215| ExitEnterCancel                        | 
-| 216| AgentRequest                           | 
-| 217| GoldMarketGetBuyOffer                  | 
-| 218| GoldMarketGetBuyOfferFromSilver        | 
-| 219| GoldMarketGetSellOffer                 | 
-| 220| GoldMarketGetSellOfferFromSilver       | 
-| 221| GoldMarketBuyGold                      | 
-| 222| GoldMarketSellGold                     | 
-| 223| GoldMarketCreateSellOrder              | 
-| 224| GoldMarketCreateBuyOrder               | 
-| 225| GoldMarketGetInfos                     | 
-| 226| GoldMarketCancelOrder                  | 
-| 227| GoldMarketGetAverageInfo               | 
-| 228| SiegeCampClaimStart                    | 
-| 229| SiegeCampClaimCancel                   | 
-| 230| SiegeCampBankOpen                      | 
-| 231| SiegeCampBankClose                     | 
-| 232| ChangeUseCraftingFocus                 | 
-| 233| TreasureChestUsingStart                | 
-| 234| TreasureChestUsingCancel               | 
-| 235| LaborerStartJob                        | 
-| 236| LaborerTakeJobLoot                     | 
-| 237| LaborerDismiss                         | 
-| 238| LaborerMove                            | 
-| 239| LaborerBuyItem                         | 
-| 240| LaborerUpgrade                         | 
-| 241| BuyPremium                             | 
-| 242| BuyTrial                               | 
-| 243| RealEstateGetAuctionData               | 
-| 244| RealEstateBidOnAuction                 | 
-| 245| GetSiegeCampCooldown                   | 
-| 246| FriendInvite                           | 
-| 247| FriendAnswerInvitation                 | 
-| 248| FriendCancelnvitation                  | 
-| 249| FriendRemove                           | 
-| 250| InventoryStack                         | 
-| 251| InventorySort                          | 
-| 252| EquipmentItemChangeSpell               | 
-| 253| ExpeditionRegister                     | 
-| 254| ExpeditionRegisterCancel               | 
-| 255| JoinExpedition                         | 
-| 256| DeclineExpeditionInvitation            | 
-| 257| VoteStart                              | 
-| 258| VoteDoVote                             | 
-| 259| RatingDoRate                           | 
-| 260| EnteringExpeditionStart                | 
-| 261| EnteringExpeditionCancel               | 
-| 262| ActivateExpeditionCheckPoint           | 
-| 263| ArenaRegister                          | 
-| 264| ArenaRegisterCancel                    | 
-| 265| ArenaLeave                             | 
-| 266| JoinArenaMatch                         | 
-| 267| DeclineArenaInvitation                 | 
-| 268| EnteringArenaStart                     | 
-| 269| EnteringArenaCancel                    | 
-| 270| UpdateCharacterStatement               | 
-| 271| BoostFarmable                          | 
-| 272| GetStrikeHistory                       | 
-| 273| UseFunction                            | 
-| 274| UsePortalEntrance                      | 
-| 275| QueryPortalBinding                     | 
-| 276| ClaimPaymentTransaction                | 
-| 277| ChangeUseAutoLP                        | 
-| 278| ClientPerformanceStats                 | 
-| 279| ExtendedHardwareStats                  | 
-| 280| TerritoryClaimStart                    | 
-| 281| TerritoryClaimCancel                   | 
-| 282| RequestAppStoreProducts                | 
-| 283| VerifyProductPurchase                  | 
-| 284| QueryGuildPlayerStats                  | 
-| 285| TrackAchievements                      | 
-| 286| DepositItemToGuildToken                | 
-| 287| WithdrawalItemFromGuildToken           | 
+|ID| Operation Name |
+|--|--| 
+|0|Unused|
+|1|Ping|
+|2|Join|
+|3|CreateAccount|
+|4|Login|
+|5|SendCrashLog|
+|6|CreateCharacter|
+|7|DeleteCharacter|
+|8|SelectCharacter|
+|9|RedeemKeycode|
+|10|GetGameServerByCluster|
+|11|GetSubscriptionDetails|
+|12|GetActiveSubscription|
+|13|GetSubscriptionUrl|
+|14|GetPurchaseGoldUrl|
+|15|GetBuyTrialDetails|
+|16|GetReferralSeasonDetails|
+|17|GetAvailableTrialKeys|
+|18|Move|
+|19|AttackStart|
+|20|CastStart|
+|21|CastCancel|
+|22|TerminateToggleSpell|
+|23|ChannelingCancel|
+|24|AttackBuildingStart|
+|25|InventoryDestroyItem|
+|26|InventoryMoveItem|
+|27|InventorySplitStack|
+|28|ChangeCluster|
+|29|ConsoleCommand|
+|30|ChatMessage|
+|31|ReportClientError|
+|32|RegisterToObject|
+|33|UnRegisterFromObject|
+|34|CraftBuildingChangeSettings|
+|35|CraftBuildingTakeMoney|
+|36|RepairBuildingChangeSettings|
+|37|RepairBuildingTakeMoney|
+|38|ActionBuildingChangeSettings|
+|39|HarvestStart|
+|40|HarvestCancel|
+|41|TakeSilver|
+|42|ActionOnBuildingStart|
+|43|ActionOnBuildingCancel|
+|44|ItemRerollQualityStart|
+|45|ItemRerollQualityCancel|
+|46|InstallResourceStart|
+|47|InstallResourceCancel|
+|48|InstallSilver|
+|49|BuildingFillNutrition|
+|50|BuildingChangeRenovationState|
+|51|BuildingBuySkin|
+|52|BuildingClaim|
+|53|BuildingGiveup|
+|54|BuildingNutritionSilverStorageDeposit|
+|55|BuildingNutritionSilverStorageWithdraw|
+|56|BuildingNutritionSilverRewardSet|
+|57|ConstructionSiteCreate|
+|58|PlaceableItemPlace|
+|59|PlaceableItemPlaceCancel|
+|60|PlaceableObjectPickup|
+|61|FurnitureObjectUse|
+|62|FarmableHarvest|
+|63|FarmableFinishGrownItem|
+|64|FarmableDestroy|
+|65|FarmableGetProduct|
+|66|FarmableFill|
+|67|LaborerObjectPlace|
+|68|LaborerObjectPlaceCancel|
+|69|CastleGateUse|
+|70|AuctionCreateOffer|
+|71|AuctionCreateRequest|
+|72|AuctionGetOffers|
+|73|AuctionGetRequests|
+|74|AuctionBuyOffer|
+|75|AuctionAbortAuction|
+|76|AuctionAbortOffer|
+|77|AuctionAbortRequest|
+|78|AuctionSellRequest|
+|79|AuctionGetFinishedAuctions|
+|80|AuctionFetchAuction|
+|81|AuctionGetMyOpenOffers|
+|82|AuctionGetMyOpenRequests|
+|83|AuctionGetMyOpenAuctions|
+|84|AuctionGetItemsAverage|
+|85|ContainerOpen|
+|86|ContainerClose|
+|87|ContainerManageSubContainer|
+|88|Respawn|
+|89|Suicide|
+|90|JoinGuild|
+|91|LeaveGuild|
+|92|CreateGuild|
+|93|InviteToGuild|
+|94|DeclineGuildInvitation|
+|95|KickFromGuild|
+|96|DuellingChallengePlayer|
+|97|DuellingAcceptChallenge|
+|98|DuellingDenyChallenge|
+|99|ChangeClusterTax|
+|100|ClaimTerritory|
+|101|GiveUpTerritory|
+|102|ChangeTerritoryAccessRights|
+|103|GetMonolithInfo|
+|104|GetClaimInfo|
+|105|GetAttackInfo|
+|106|GetTerritorySeasonPoints|
+|107|GetAttackSchedule|
+|108|ScheduleAttack|
+|109|GetMatches|
+|110|GetMatchDetails|
+|111|JoinMatch|
+|112|LeaveMatch|
+|113|ChangeChatSettings|
+|114|LogoutStart|
+|115|LogoutCancel|
+|116|ClaimOrbStart|
+|117|ClaimOrbCancel|
+|118|DepositToGuildAccount|
+|119|WithdrawalFromAccount|
+|120|ChangeGuildPayUpkeepFlag|
+|121|ChangeGuildTax|
+|122|GetMyTerritories|
+|123|MorganaCommand|
+|124|GetServerInfo|
+|125|InviteMercenaryToMatch|
+|126|SubscribeToCluster|
+|127|AnswerMercenaryInvitation|
+|128|GetCharacterEquipment|
+|129|GetCharacterSteamAchievements|
+|130|GetCharacterStats|
+|131|GetKillHistoryDetails|
+|132|LearnMasteryLevel|
+|133|ReSpecAchievement|
+|134|ChangeAvatar|
+|135|GetRankings|
+|136|GetRank|
+|137|GetGvgSeasonRankings|
+|138|GetGvgSeasonRank|
+|139|GetGvgSeasonHistoryRankings|
+|140|KickFromGvGMatch|
+|141|GetChestLogs|
+|142|InviteToPlayerTrade|
+|143|PlayerTradeCancel|
+|144|PlayerTradeInvitationAccept|
+|145|PlayerTradeAddItem|
+|146|PlayerTradeRemoveItem|
+|147|PlayerTradeAcceptTrade|
+|148|PlayerTradeSetSilverOrGold|
+|149|SendMiniMapPing|
+|150|Stuck|
+|151|BuyRealEstate|
+|152|ClaimRealEstate|
+|153|GiveUpRealEstate|
+|154|ChangeRealEstateOutline|
+|155|GetMailInfos|
+|156|ReadMail|
+|157|SendNewMail|
+|158|DeleteMail|
+|159|ClaimAttachmentFromMail|
+|160|UpdateLfgInfo|
+|161|GetLfgInfos|
+|162|GetMyGuildLfgInfo|
+|163|GetLfgDescriptionText|
+|164|LfgApplyToGuild|
+|165|AnswerLfgGuildApplication|
+|166|GetClusterInfo|
+|167|RegisterChatPeer|
+|168|SendChatMessage|
+|169|JoinChatChannel|
+|170|LeaveChatChannel|
+|171|SendWhisperMessage|
+|172|Say|
+|173|PlayEmote|
+|174|StopEmote|
+|175|GetClusterMapInfo|
+|176|AccessRightsChangeSettings|
+|177|Mount|
+|178|MountCancel|
+|179|BuyJourney|
+|180|SetSaleStatusForEstate|
+|181|ResolveGuildOrPlayerName|
+|182|GetRespawnInfos|
+|183|MakeHome|
+|184|LeaveHome|
+|185|ResurrectionReply|
+|186|AllianceCreate|
+|187|AllianceDisband|
+|188|AllianceGetMemberInfos|
+|189|AllianceInvite|
+|190|AllianceAnswerInvitation|
+|191|AllianceCancelInvitation|
+|192|AllianceKickGuild|
+|193|AllianceLeave|
+|194|AllianceChangeGoldPaymentFlag|
+|195|AllianceGetDetailInfo|
+|196|GetIslandInfos|
+|197|AbandonMyIsland|
+|198|BuyMyIsland|
+|199|BuyGuildIsland|
+|200|AbandonGuildIsland|
+|201|UpgradeMyIsland|
+|202|UpgradeGuildIsland|
+|203|TerritoryFillNutrition|
+|204|TeleportBack|
+|205|PartyInvitePlayer|
+|206|PartyAnswerInvitation|
+|207|PartyLeave|
+|208|PartyKickPlayer|
+|209|PartyMakeLeader|
+|210|PartyChangeLootSetting|
+|211|GetGuildMOTD|
+|212|SetGuildMOTD|
+|213|ExitEnterStart|
+|214|ExitEnterCancel|
+|215|AgentRequest|
+|216|GoldMarketGetBuyOffer|
+|217|GoldMarketGetBuyOfferFromSilver|
+|218|GoldMarketGetSellOffer|
+|219|GoldMarketGetSellOfferFromSilver|
+|220|GoldMarketBuyGold|
+|221|GoldMarketSellGold|
+|222|GoldMarketCreateSellOrder|
+|223|GoldMarketCreateBuyOrder|
+|224|GoldMarketGetInfos|
+|225|GoldMarketCancelOrder|
+|226|GoldMarketGetAverageInfo|
+|227|SiegeCampClaimStart|
+|228|SiegeCampClaimCancel|
+|229|TreasureChestUsingStart|
+|230|TreasureChestUsingCancel|
+|231|LaborerStartJob|
+|232|LaborerTakeJobLoot|
+|233|LaborerDismiss|
+|234|LaborerMove|
+|235|LaborerBuyItem|
+|236|LaborerUpgrade|
+|237|BuyPremium|
+|238|BuyTrial|
+|239|RealEstateGetAuctionData|
+|240|RealEstateBidOnAuction|
+|241|GetSiegeCampCooldown|
+|242|FriendInvite|
+|243|FriendAnswerInvitation|
+|244|FriendCancelnvitation|
+|245|FriendRemove|
+|246|InventoryStack|
+|247|InventorySort|
+|248|EquipmentItemChangeSpell|
+|249|ExpeditionRegister|
+|250|ExpeditionRegisterCancel|
+|251|JoinExpedition|
+|252|DeclineExpeditionInvitation|
+|253|VoteStart|
+|254|VoteDoVote|
+|255|RatingDoRate|
+|256|EnteringExpeditionStart|
+|257|EnteringExpeditionCancel|
+|258|ActivateExpeditionCheckPoint|
+|259|ArenaRegister|
+|260|ArenaRegisterCancel|
+|261|ArenaLeave|
+|262|JoinArenaMatch|
+|263|DeclineArenaInvitation|
+|264|EnteringArenaStart|
+|265|EnteringArenaCancel|
+|266|ArenaCustomMatch|
+|267|UpdateCharacterStatement|
+|268|BoostFarmable|
+|269|GetStrikeHistory|
+|270|UseFunction|
+|271|UsePortalEntrance|
+|272|QueryPortalBinding|
+|273|ClaimPaymentTransaction|
+|274|ChangeUseFlag|
+|275|ClientPerformanceStats|
+|276|ExtendedHardwareStats|
+|277|TerritoryClaimStart|
+|278|TerritoryClaimCancel|
+|279|RequestAppStoreProducts|
+|280|VerifyProductPurchase|
+|281|QueryGuildPlayerStats|
+|282|TrackAchievements|
+|283|DepositItemToGuildToken|
+|284|WithdrawalItemFromGuildToken|
+|285|AuctionSellSpecificItemRequest|
+|286|FishingStart|
+|287|FishingCasting|
+|288|FishingCast|
+|289|FishingCatch|
+|290|FishingPull|
+|291|FishingGiveLine|
+|292|FishingFinish|
+|293|FishingCancel|
+|294|CreateGuildAccessTag|
+|295|DeleteGuildAccessTag|
+|296|RenameGuildAccessTag|
+|297|FlagGuildAccessTagGuildPermission|
+|298|AssignGuildAccessTag|
+|299|RemoveGuildAccessTagFromPlayer|
+|300|ModifyGuildAccessTagEditors|
+|301|RequestPublicAccessTags|
+|302|ChangeAccessTagPublicFlag|
+|303|UpdateGuildAccessTag|
+|304|SteamStartMicrotransaction|
+|305|SteamFinishMicrotransaction|
+|306|SteamIdHasActiveAccount|
+|307|CheckEmailAccountState|
+|308|LinkAccountToSteamId|
+|309|BuyGvgSeasonBooster|
