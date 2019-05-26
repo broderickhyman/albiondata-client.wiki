@@ -1,3 +1,4 @@
+# Data may be inaccurate from many game updates
 Type: Operation Request
 
 Code: InventoryMoveItem ~26
