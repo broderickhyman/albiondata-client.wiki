@@ -1,3 +1,4 @@
+# Data may be inaccurate from many game updates
 Event Type: 22
 
 Description: This gets sent when a new player "spawns" (excluding the current player itself)
