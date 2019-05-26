@@ -1,3 +1,4 @@
+# Data may be inaccurate from many game updates
 Operation Type: Request and Response
 
 ## Example Output (Response)
