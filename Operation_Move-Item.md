@@ -1,6 +1,6 @@
 Type: Operation Request
 
-Code: 21
+Code: InventoryMoveItem ~26
 
 Associated Event: [[Item Moved|Event_Item Moved]]
 
