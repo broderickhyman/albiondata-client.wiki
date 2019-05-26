@@ -1,3 +1,4 @@
+# Data may be inaccurate from many game updates
 Event Type: 16
 
 Description: This event gets sent regularly to inform the game client about its real position of itself and other players. For some reason this message is usually sent twice, but with different sub-types.
