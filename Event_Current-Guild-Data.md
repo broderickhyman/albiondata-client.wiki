@@ -1,4 +1,4 @@
-Event Type: 76
+Event Type: Unknown - changed
 
 Description: Seems to contain a lot of information about the guild of the player, such as its members
 
