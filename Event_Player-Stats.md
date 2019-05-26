@@ -1,3 +1,4 @@
+# Data may be inaccurate from many game updates
 Event Type: 106
 
 ## Example Output
