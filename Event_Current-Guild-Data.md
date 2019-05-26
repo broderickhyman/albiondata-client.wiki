@@ -1,3 +1,5 @@
+# Data may be inaccurate from many game updates
+
 Event Type: Unknown - changed
 
 Description: Seems to contain a lot of information about the guild of the player, such as its members
