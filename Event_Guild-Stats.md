@@ -1,3 +1,4 @@
+# Data may be inaccurate from many game updates
 Event Type: 109
 
 Description: Seems to contain general stats about a guild
