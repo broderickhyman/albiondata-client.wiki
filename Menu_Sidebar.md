@@ -10,6 +10,7 @@
     * [[Player Stats|Event_Player Stats]]
     * [[Player Spawned|Event_Player Spawned]]
   * [[Operations|Enums-Operations]]
+    * [[Get Offers|AuctionGetOffers]]
     * [[Move Item|Operation_Move Item]]
     * [[Get Guild Description|Operation_Get Guild Description]]
   * [[Identifier|Identifier]]
