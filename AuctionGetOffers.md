@@ -21,7 +21,7 @@ map[0:16 1: 11:0 12:true 2: 253:74 3: 4:0 5: 7:0 8: 9:50]
 | 8   | EnchantmentLevel | string    |||
 | 9   | MaxResults       | uint32    |||
 | 11  | SortType         | int       |||
-| 12  | IsAscendingOrder | bool      |||
+| 12  | ???              | bool      |||
 
 Field 11:
 ```
