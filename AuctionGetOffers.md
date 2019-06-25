@@ -20,7 +20,18 @@ map[0:16 1: 11:0 12:true 2: 253:74 3: 4:0 5: 7:0 8: 9:50]
 | 6   | ItemIds          | []uint16  |||
 | 8   | EnchantmentLevel | string    |||
 | 9   | MaxResults       | uint32    |||
+| 11  | SortType         | int       |||
 | 12  | IsAscendingOrder | bool      |||
+
+Field 11:
+```
+0 -> order by price ascending
+1 -> order by price descending
+2 -> order by Duration ascending
+3 -> order by Duration descending
+4 -> order by name ascending
+5 -> order by name descending
+```
 
 ## Example Response
 ```
