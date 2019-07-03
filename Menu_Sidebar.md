@@ -3,6 +3,7 @@
   * [[Building in Windows|Building-in-Windows]]
 * [[Developer Documentation|Developer-Documentation]]
   * [[Events|Enums-Events]]
+    * [[Attach Item Container|Event_AttachItemContainer]] 
     * [[Current Guild Data|Event_Current Guild Data]]
     * [[Guild Stats|Event_Guild Stats]]
     * [[Item Moved|Event_Item Moved]]
