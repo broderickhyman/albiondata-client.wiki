@@ -1,7 +1,7 @@
 
 Event Type:  EventCodes.AttachItemContainer (87)
 
-Description: Basically everything which holds items (bank, chests, inventory, ...) are regarded as "containers". Each container has a unique UUID. This event is trigged, when the container "spawns" in the player´s cluster , i.e. by joining bank zone.
+Description: Basically everything which holds items (bank, chests, inventory, ...) are considered "containers". Each container has a unique UUID. This event is trigged, when the container "spawns" in the player´s cluster , i.e. by joining bank zone.
 
 ## Example Output of packet (json)
 ```
