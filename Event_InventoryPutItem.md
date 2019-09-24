@@ -1,5 +1,5 @@
 # Data may be inaccurate from many game updates
-Event Type: 20
+Event Type: 22
 
 Description: Basically everything which holds items (bank, chests, inventory, equipped items) are regarded as "containers". Each container has a unique UUID. This event is trigged, when contents of the container have been changed by the player, i.e. by moving them.
 
@@ -7,7 +7,7 @@ Note: If you move something from one container to the other, you only see the co
 
 ## Example Output
 ```
-map[0:335 1:8 2:[122 51 -67 -80 -91 -92 -73 68 -66 -65 -18 99 24 46 -65 117] 3:11 252:20]"
+map[0:335 1:8 2:[122 51 -67 -80 -91 -92 -73 68 -66 -65 -18 99 24 46 -65 117] 3:11 252:22]"
 ```
 
 ## Fields
