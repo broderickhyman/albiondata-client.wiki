@@ -24,14 +24,6 @@ Follow the guide on this page for testing the install. In Windows
 Other than that, the instructions should be followed completely.
 Once that works, we're ready to move on.
 
-## Installing Dep
-Dep will help us pull in all of the dependencies for the project.
-
-Open a shell and run `go get -u github.com/golang/dep/cmd/dep`.
-
-Test Dep in Git Bash by typing `dep --version`. You should be
-presented with a version string.
-
 ## Supporting Software
 
 ### MinGW-64
@@ -77,13 +69,6 @@ cd src/github.com/broderickhyman
 Clone the repo
 
 `git clone https://github.com/broderickhyman/albiondata-client.git`
-
-### Fetch supporting Libraries
-
-```
-cd albiondata-client/
-dep ensure
-```
 
 ### Build the Client
 
