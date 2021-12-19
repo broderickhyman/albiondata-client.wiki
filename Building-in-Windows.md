@@ -3,21 +3,21 @@ These instructions are specific to Windows 10 but should work in
 earlier versions with a minor bit of tweaking.
 
 ## Installing Git
-[Git Download Link](https://linkify.me/kr4xxug)
+[Git Download Link](https://git-scm.com/download/win)
 
 Download and install the Git software from the Download Link.
 Choose to use Git in Git Bash only.
 
 ## Installing and Configuring Go
 ### Downloading and Installing
-[Go Download Link](https://linkify.me/kr4xxug)
+[Go Download Link](https://golang.org/doc/install#windows)
 
 Grab the Microsoft Windows installer from the Download Link page.
 Install via the MSI. After installation, open up Git Bash and run
 `go version` to ensure a proper response.
 
 ### Testing Go
-[Go Getting Started](https://linkify.me/kr4xxug)
+[Go Getting Started](https://golang.org/doc/install#windows)
 
 Follow the guide on this page for testing the install. In Windows
 10, I had to create the `\go` directory in `%userprofile%\go`.
@@ -30,7 +30,7 @@ Once that works, we're ready to move on.
 Used for building required libraries
 
 #### Download and Install
-[Download](https://linkify.me/kr4xxug)
+[Download](https://sourceforge.net/projects/mingw-w64/files/latest/download)
 
 **NOTE**: Ensure that when installing you select "Architecture: x86_64".
 If you do not, you will get errors when trying to compile software during
